@@ -4,6 +4,10 @@ A customer support resolution agent with a first-class guardrails layer.
 Tickets in, routed resolutions out, and a separate safety module that can
 veto any draft before it reaches a customer.
 
+For the full internals (component map, a step by step run, the scoring
+and grounding rules with their tradeoffs, extension points, and known
+limits), see [DEEP-DIVE.md](DEEP-DIVE.md).
+
 ## Why this exists
 
 Support agents fail in two distinct ways: they answer from the wrong
